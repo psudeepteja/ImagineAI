@@ -22,8 +22,8 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Relay — your AI chat",
-  description: "A self-hosted AI chat interface built with Next.js and Tailwind CSS.",
+  title: "ImagineAI",
+  description: "A Sudeep Teja Product",
 };
 
 export default function RootLayout({
