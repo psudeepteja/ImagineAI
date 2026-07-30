@@ -24,6 +24,9 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "ImagineAI",
   description: "A Sudeep Teja Product",
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
