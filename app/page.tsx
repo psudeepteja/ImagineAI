@@ -159,7 +159,7 @@ export default function Home() {
   }, [isDesktop]);
 
   return (
-    <div className="flex h-screen bg-[#fff]">
+    <div className="flex bg-[#fff]">
       <Sidebar
         conversations={summaries}
         activeId={activeId}

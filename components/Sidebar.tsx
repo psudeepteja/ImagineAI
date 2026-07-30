@@ -31,14 +31,14 @@ export default function Sidebar({
       {isOpen && (
         <div
           onClick={onClose}
-          className="fixed inset-0 bg-dim z-30 lg:hidden"
+          className="fixed inset-0 bg-[#fff] z-30 lg:hidden"
           aria-hidden="true"
         />
       )}
 
       <aside
         className={`
-          fixed lg:static inset-y-0 left-0 z-40
+          fixed lg:static inset-y-0 left-0 z-40 bg-[#fff]
           flex w-72 shrink-0 flex-col border-r border-paper-border  h-screen
           transform transition-transform duration-200 ease-in-out
           ${isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}
